@@ -1,16 +1,92 @@
-# React + Vite
+# 👋 Hi, I'm Ansh Kachhadiya
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### 🚀 Aspiring Full Stack Developer | Java Backend Developer
 
-Currently, two official plugins are available:
+Welcome to my personal portfolio repository! I'm passionate about building scalable backend applications and modern, responsive web experiences. Currently, I'm strengthening my frontend development skills while continuing to explore backend technologies.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+🌐 **Portfolio Website:** [Live Demo](YOUR_VERCEL_URL_HERE)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 👨‍💻 About Me
 
-## Expanding the ESLint configuration
+- 🎓 Aspiring Software Developer
+- ☕ Focused on Java Backend Development
+- 🌱 Currently learning React and modern frontend development
+- 🔐 Experienced with Spring Boot, REST APIs and JWT Authentication
+- ⚙️ Exploring Docker, Redis and Apache Kafka
+- 🎯 Goal: Become a Full Stack Developer
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+**Frontend**
+- HTML5, CSS3, JavaScript
+- React.js
+- Tailwind CSS
+- Responsive Web Design
+
+**Backend**
+- Java
+- Spring Boot
+- Spring Security
+- REST APIs
+- JWT Authentication
+- Hibernate
+
+**Database & Tools**
+- MongoDB, MySQL, PostgreSQL
+- Redis
+- Apache Kafka
+- Docker
+- Git & GitHub
+- Postman
+
+---
+
+## 🚀 Featured Projects
+
+### 1. ShopSphere – E-Commerce Backend
+- Java, Spring Boot, MongoDB
+- JWT Authentication
+- Spring Security
+- REST API Development
+
+### 2. Journal App – Advanced Backend Application
+- Java, Spring Boot, MongoDB
+- JWT & Spring Security
+- Apache Kafka
+- Docker & Redis
+- External API Integration
+
+### 3. Student Feedback System
+- Java, Spring Boot, MySQL
+- HTML, CSS, JavaScript
+- Full Stack Application
+
+---
+
+## ✨ Portfolio Features
+
+- Modern and interactive UI
+- Responsive design for mobile, tablet and desktop
+- Creative robotics-inspired animations
+- Interactive mouse-follow effects
+- Animated sections and hover effects
+- Skills and project showcase
+- Contact and social media links
+
+---
+
+## 📬 Connect With Me
+
+- **Email:** [anshkachhadiya6@gmail.com](mailto:anshkachhadiya6@gmail.com)
+- **GitHub:** [AnshKachhadiya](https://github.com/AnshKachhadiya)
+- **LinkedIn:** [Ansh Kachhadiya](https://www.linkedin.com/in/ansh-kachhadiya/)
+
+---
+
+⭐ If you like my portfolio, feel free to explore the repository!
+
+**Thanks for visiting!**
