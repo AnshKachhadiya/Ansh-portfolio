@@ -50,7 +50,7 @@ function App() {
       number: "01",
       title: "ShopSphere",
       subtitle: "E-Commerce Backend",
-      status: "IN DEVELOPMENT",
+      status: "COMPLETED PROJECT",
       description:
         "A backend-focused e-commerce application built to manage products, users, authentication, shopping carts and orders. Focused on secure APIs and scalable backend architecture.",
       technologies: ["Java", "Spring Boot", "MongoDB", "Spring Security", "JWT", "REST APIs"],
